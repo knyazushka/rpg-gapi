@@ -1,0 +1,12 @@
+.env
+.git
+.github
+.idea
+.vscode
+deploy
+docs
+var
+bin
+*.exe
+*.test
+*.out
